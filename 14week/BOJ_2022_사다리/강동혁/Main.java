@@ -30,9 +30,9 @@ public class Main {
                 middle= start+(end-start)/2;
 
                 // h1 = 루트 x제곱 - w제곱
-                double h1 =  Math.sqrt(Math.pow(x,2)-Math.pow(middle,2)) ;
+                double h1 =  Math.sqrt(Math.pow(x,2)-Math.pow(middle,2));
                 // h2 = 루트 y제곱 - w제곱
-                double h2 =  Math.sqrt(Math.pow(y,2)-Math.pow(middle,2)) ;
+                double h2 =  Math.sqrt(Math.pow(y,2)-Math.pow(middle,2));
                 
                 double tempc = (h1*h2)/(h1+h2);
 
